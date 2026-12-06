@@ -240,6 +240,11 @@
       "date": "2026-12-05",
       "path": "2026/12/05/index.json",
       "sha256": "2b2d7792bbcae3d0ac8102ea337b55744e080a9004e2f15ece2da943aa62b293"
+    },
+    {
+      "date": "2026-12-06",
+      "path": "2026/12/06/index.json",
+      "sha256": "8c5aa7370e00ef1d9029d978e98877c9bac902ba0dc1e285de09ee11565d8d92"
     }
   ]
 }
