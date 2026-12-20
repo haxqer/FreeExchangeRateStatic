@@ -310,6 +310,11 @@
       "date": "2026-12-19",
       "path": "2026/12/19/index.json",
       "sha256": "6a951aa96b98088ddb89da4398bca0a61d3a0fa317f65d9a6390771bb079addb"
+    },
+    {
+      "date": "2026-12-20",
+      "path": "2026/12/20/index.json",
+      "sha256": "a4ead567ec0523980f561fd47e461e45d66a718f6895756a3c17d8fcc9419fd5"
     }
   ]
 }
