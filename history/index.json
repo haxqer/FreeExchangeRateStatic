@@ -335,6 +335,11 @@
       "date": "2026-12-24",
       "path": "2026/12/24/index.json",
       "sha256": "c98801ae3f2bc03b6e9bc682ee61e3acdcda8bb5af4a4e70b47aae4c34e623ad"
+    },
+    {
+      "date": "2026-12-25",
+      "path": "2026/12/25/index.json",
+      "sha256": "5e78e254c02b77550e6dee3ccf9b8bb6f130930ec6db6d3f3b7aac4e8c2d96ed"
     }
   ]
 }
