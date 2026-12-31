@@ -365,6 +365,11 @@
       "date": "2026-12-30",
       "path": "2026/12/30/index.json",
       "sha256": "55bdd0340ad3ab8a82a09d3171185d709d158cf3070f89f8219bca03a0094948"
+    },
+    {
+      "date": "2026-12-31",
+      "path": "2026/12/31/index.json",
+      "sha256": "1a87d2b9cfc0f77053a682b7491b61ade6040da3f015db4b7a8f56773a5bb43f"
     }
   ]
 }
