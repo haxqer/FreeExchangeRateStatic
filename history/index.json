@@ -375,6 +375,11 @@
       "date": "2027-01-01",
       "path": "2027/01/01/index.json",
       "sha256": "db95fa2fd5994902943e7f80a943da726edc7a01ea184f4a947faec1f6310aab"
+    },
+    {
+      "date": "2027-01-02",
+      "path": "2027/01/02/index.json",
+      "sha256": "afbd495837112cf22334674ed31dbda498f5c7fff4d2290ad468e7f5467f97b6"
     }
   ]
 }
